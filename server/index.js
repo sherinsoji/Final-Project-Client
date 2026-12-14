@@ -14,7 +14,7 @@ const app = express();
 
 app.use(cors());
 app.use(express.json({ limit: "10mb" }));
-const connectionString = "mongodb+srv://cathrinsoji27_db_user:admin@postit.pykfsey.mongodb.net/";
+const connectionString = "mongodb+srv://cathrinsoji27_db_user:admin123@postit.pykfsey.mongodb.net/";
 mongoose.connect(connectionString);
 
 const __filename = fileURLToPath(import.meta.url);
