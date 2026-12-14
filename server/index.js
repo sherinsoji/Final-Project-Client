@@ -204,6 +204,16 @@ console.log("User:", userToUpdate);
 });
 
 
-app.listen(PORT, "0.0.0.0", () => {
-      console.log(`Server running on port ${PORT}`);
+const PORT = process.env.PORT || 3001;
+
+mongoose.connect(process.env.MONGO_URI)
+    .then(() => {
+        console.log("MongoDB connected successfully!");
+
+        app.listen(PORT, "0.0.0.0", () => {
+            console.log(`Server running on port ${PORT}`);
+        });
+    })
+    .catch((error) => {
+        console.log("MongoDB connection failed:", error);
     });
