@@ -204,7 +204,6 @@ console.log("User:", userToUpdate);
 });
 
 
-app.listen(3001,()=>
-{
-    console.log("You are connected!");
-});
+app.listen(PORT, "0.0.0.0", () => {
+      console.log(`Server running on port ${PORT}`);
+    });
