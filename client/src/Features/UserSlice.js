@@ -64,7 +64,7 @@ export const updateUserProfile = createAsyncThunk(
   async (userData, thunkAPI) => {
     try {
       const response = await axios.put(
-        `http://localhost:3001/updateUserProfile/${userData.email}`,
+        `https://final-project-server-rori.onrender.com/${userData.email}`,
         userData
       );
 
