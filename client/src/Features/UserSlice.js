@@ -12,7 +12,7 @@ export const registerUser = createAsyncThunk("users/registerUser",
         try
         {
            const response =  await
-           axios.post(`https://final-project-server-rori.onrender.com`,{
+           axios.post(`https://final-project-server-rori.onrender.com/registerUser`,{
             name:userData.name,
             email:userData.email,
             password:userData.password,
@@ -34,7 +34,7 @@ export const login = createAsyncThunk("users/login", async(userData)=>
     try
     {
         const response = await 
-        axios.post(`https://final-project-server-rori.onrender.com`,
+        axios.post(`https://final-project-server-rori.onrender.com/login`,
             {
                 email:userData.email,
                 password:userData.password,
@@ -54,7 +54,7 @@ export const login = createAsyncThunk("users/login", async(userData)=>
 
 export const logout = createAsyncThunk("/users/logout", async () => {
     try {
-      const response = await axios.post(`https://final-project-server-rori.onrender.com`);
+      const response = await axios.post(`https://final-project-server-rori.onrender.com/logout`);
     } catch (error) {}
   });  
 
